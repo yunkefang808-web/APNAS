@@ -206,16 +206,7 @@ For detailed quantitative comparisons and ablation studies, please refer to the 
 
 ## Citation
 
-If you find this work useful for your research, please consider citing our paper:
-
-```bibtex
-@article{fang2025apnas,
-  title={Target Recognition of SAR Complex Images Based on Neural Architecture Search},
-  author={Fang, Yunke and Wan, Huiyao and Nurmamat, Pazilat and Chen, Jie and Huang, Zhixiang and Li, Yingsong and Cao, Yice},
-  journal={IEEE Transactions on Aerospace and Electronic Systems},
-  year={2025}
-}
-```
+Our paper is currently under review. The citation information will be updated here once it is officially published. Please check back later.
 
 ---
 
